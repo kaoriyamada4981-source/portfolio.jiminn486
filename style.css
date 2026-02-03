@@ -1,0 +1,121 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* ===== トップナビゲーション（横並び） ===== */
+.nav-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  flex-wrap: wrap;
+  padding: 1rem 1.5rem;
+  background: rgba(40, 40, 40, 0.95);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.nav-top a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-top a:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.nav-top a.active {
+  background: rgba(255,255,255,0.25);
+  font-weight: bold;
+}
+
+/* ===== メインコンテンツエリア ===== */
+.main-wrap {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 52px);
+}
+
+/* ホーム用：1.png をメイン画像として表示 */
+.page-home {
+  position: relative;
+  width: 100%;
+  max-width: 1366px;
+  margin: 0 auto;
+  flex: 1;
+}
+
+.page-home img {
+  display: block;
+  width: 100%;
+  height: auto;
+  vertical-align: bottom;
+}
+
+/* 各ページ用：背景画像で表示 */
+.page {
+  position: relative;
+  width: 100%;
+  max-width: 1366px;
+  margin: 0 auto;
+  min-height: 60vh;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: top center;
+  flex: 1;
+}
+
+/* ===== ホームへ戻るボタン（中央下） ===== */
+.home-btn-wrap {
+  position: absolute;
+  left: 50%;
+  bottom: 2rem;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.home-btn-wrap .home-btn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background: rgba(60, 60, 60, 0.9);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.home-btn-wrap .home-btn:hover {
+  background: rgba(80, 80, 80, 0.95);
+  transform: translateY(-2px);
+}
+
+/* ホームページではホームへ戻るボタンは非表示（ナビで十分なため） */
+.page-home .home-btn-wrap {
+  display: none;
+}
+
+/* 旧ボタン用（必要なら残す） */
+.btn {
+  position: absolute;
+  left: 63.32%;
+  width: 8.78%;
+  height: 2.47%;
+  z-index: 10;
+}
+
+.btn-1 { top: 4.56%; }
+.btn-2 { top: 7.55%; }
+.btn-3 { top: 10.54%; }
+.btn-4 { top: 13.53%; }
+.btn-5 { top: 16.52%; }
+.btn-6 { top: 19.51%; }
